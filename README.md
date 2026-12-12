@@ -14,7 +14,7 @@ Aggiorna->da la possibilità di fornire un file json su discordo al bot, quest'u
   CommandListener è la classe che si occupa di fare in modo che il bot riceva i comandi su discord e di caricare la classe Command correlata.
   DiscorbotBot.class è il main, prende il token del bot da config.properties.
 
-  Il mercato utilizza una classe Merce da: private String nome; private int quantita; private int costo; private String valuta; insieme alle funzioni correlate per gestirle.
+  Il mercato utilizza una classe Merce composta da: private String nome, private int quantita, private int costo, private String valuta, insieme alle funzioni correlate per gestirle.
   Mercato è un Arraylist di oggetti merce e per creare una sua istanza bisogna fornire il filepath di un file json raggiungibile, ovviamente insieme a questo costruttore ci sono anche le funzioni
   per gestire la classe mercato.
   id_path è una Hashmap<String,String> in cui il bot accede con l'id del canale dove è stato usato il commando "Mercato" per ricevere il filepath del file json correlato.
