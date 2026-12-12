@@ -1,0 +1,10 @@
+com\danbdi\commands\EchoCommand.class
+com\danbdi\config\BotConfig.class
+com\danbdi\commands\InfoCommand.class
+com\danbdi\DiscordBot.class
+com\danbdi\listeners\CommandListener.class
+com\danbdi\commands\Command.class
+com\danbdi\mercato\mercato.class
+com\danbdi\mercato\merce.class
+com\danbdi\mercato\test.class
+com\danbdi\commands\PingCommand.class
